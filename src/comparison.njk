@@ -1,0 +1,61 @@
+{% set starter = region.prices.starter %}
+{% set team = region.prices.team %}
+  <header style="background: #0A192F; color: #FFFFFF; overflow: hidden">
+    {% include "partials/navbar.njk" %}
+  </header>
+  <main>
+  <section style="background: #0A192F; color: #FFFFFF; padding: 100px 0">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
+      <nav aria-label="Breadcrumb" style="font-size: 14px; color: #8FA3BF"><a href="{{ region | regionPath }}/" style="color: #8FA3BF">IDsign</a> / {{ competitor.name }} alternative</nav>
+      <h1 class="ids-h1" style="margin: 24px 0 0; font-size: 64px; line-height: 1.02; font-weight: 300; letter-spacing: -0.045em; max-width: 920px">{{ competitor.article }} {{ competitor.name }} alternative<br><strong style="font-weight: 700">that verifies who signed.</strong></h1>
+      <p style="margin: 26px 0 0; font-size: 19px; line-height: 1.6; color: #C9D6E6; max-width: 720px">{{ competitor.intro }}</p>
+      <div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 36px">
+        <a class="ids-btn" href="{{ region | regionPath }}/#pricing" style="background: #1ECBFF; color: #0A192F; font-weight: 600; font-size: 16px; text-decoration: none; padding: 16px 28px; border-radius: 999px">See plans from {{ starter.annual | price(region) }}</a>
+        <a class="ids-btn" href="mailto:verify@idmetagroup.com?subject=IDsign%20demo%20request" style="border: 1.5px solid rgba(255,255,255,0.4); color: #FFFFFF; font-weight: 600; font-size: 16px; text-decoration: none; padding: 15px 28px; border-radius: 999px">Book a demo</a>
+      </div>
+    </div>
+  </section>
+  <section style="padding: 100px 0; background: #FFFFFF">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 48px">
+      <div><h2 class="ids-h2" style="margin: 0; font-size: 44px; line-height: 1.08; font-weight: 300; letter-spacing: -0.035em">What stays<br><strong style="font-weight: 700">familiar.</strong></h2>
+        <p style="margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: #23415F; max-width: 760px">The everyday e-signing your team already does in {{ competitor.shortName }}.</p>
+        <ul style="list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 14px"><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #12B76A; font-weight: 700" aria-hidden="true">✓</span><span>Upload a document, place fields and send in minutes</span></li>
+          <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #12B76A; font-weight: 700" aria-hidden="true">✓</span><span>Signing order, approvers and copies on completion</span></li>
+          <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #12B76A; font-weight: 700" aria-hidden="true">✓</span><span>Templates you save once and share across the company</span></li>
+          <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #12B76A; font-weight: 700" aria-hidden="true">✓</span><span>Access codes to lock sensitive envelopes</span></li>
+          <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #12B76A; font-weight: 700" aria-hidden="true">✓</span><span>Reports on completion rate, volume and turnaround</span></li>
+          <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #12B76A; font-weight: 700" aria-hidden="true">✓</span><span>Custom roles and permissions, plus webhooks for your systems</span></li></ul></div>
+      <div style="background: #0A192F; color: #FFFFFF; border-radius: 28px; padding: 40px"><h2 class="ids-h2" style="margin: 0; font-size: 44px; line-height: 1.08; font-weight: 300; letter-spacing: -0.035em">What IDsign<br><strong style="font-weight: 700">adds.</strong></h2>
+        <ul style="list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 14px"><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #1ECBFF; font-weight: 700" aria-hidden="true">✓</span><span>Verified signers: ID document check, liveness and face match before the signer sees the document</span></li>
+          <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #1ECBFF; font-weight: 700" aria-hidden="true">✓</span><span>AML, PEP and sanctions screening in the same flow</span></li>
+          <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #1ECBFF; font-weight: 700" aria-hidden="true">✓</span><span>Government source validation where available in your market</span></li>
+          <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #1ECBFF; font-weight: 700" aria-hidden="true">✓</span><span>Identity, consent and signature sealed into one evidence record</span></li>
+          <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #1ECBFF; font-weight: 700" aria-hidden="true">✓</span><span>Identity checks billed per completed verification, never per attempt</span></li>
+          <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.55"><span style="color: #1ECBFF; font-weight: 700" aria-hidden="true">✓</span><span>Local-currency pricing for Australia, Malaysia, Indonesia, the Philippines and Singapore</span></li></ul></div>
+    </div>
+  </section>
+  <section style="padding: 100px 0; background: #EAF8FF">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
+      <h2 class="ids-h2" style="margin: 0; font-size: 44px; line-height: 1.08; font-weight: 300; letter-spacing: -0.035em">Pricing in {{ region.name }}.<br><strong style="font-weight: 700">Simple e-sign from {{ starter.annual | price(region) }}.</strong></h2>
+      <p style="margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: #23415F; max-width: 760px">Per user per month, excluding {{ region.tax }}. Every plan signs without ID checks; identity checks are billed per completed verification when you switch them on.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 20px; margin-top: 40px">
+        <div style="background: #FFFFFF; border: 2px solid #0A192F; border-radius: 24px; padding: 32px"><h3 style="margin: 0; font-size: 22px">Starter</h3><p style="margin: 14px 0 0; font-size: 40px; font-weight: 700; letter-spacing: -0.03em">{{ starter.annual | price(region) }}</p><p style="margin: 6px 0 0; font-size: 15px; color: #3D5470">billed annually, or {{ starter.monthly | price(region) }} monthly</p></div>
+        <div style="background: #FFFFFF; border: 1px solid #DDE7F1; border-radius: 24px; padding: 32px"><h3 style="margin: 0; font-size: 22px">Team</h3><p style="margin: 14px 0 0; font-size: 40px; font-weight: 700; letter-spacing: -0.03em">{{ team.annual | price(region) }}</p><p style="margin: 6px 0 0; font-size: 15px; color: #3D5470">billed annually, or {{ team.monthly | price(region) }} monthly</p></div>
+        <div style="background: #FFFFFF; border: 1px solid #DDE7F1; border-radius: 24px; padding: 32px"><h3 style="margin: 0; font-size: 22px">Business</h3><p style="margin: 14px 0 0; font-size: 40px; font-weight: 700; letter-spacing: -0.03em">Let's chat</p><p style="margin: 6px 0 0; font-size: 15px; color: #3D5470">for regulated organisations</p></div>
+      </div>
+      <div style="display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-top: 28px">
+        <a class="ids-btn" href="{{ region | regionPath }}/#pricing" style="background: #0A192F; color: #FFFFFF; font-weight: 600; font-size: 16px; text-decoration: none; padding: 15px 28px; border-radius: 999px">See full pricing</a>
+        {% include "partials/region-select.njk" %}
+      </div>
+    </div>
+  </section>
+  <section style="padding: 100px 0; background: #FFFFFF">
+    <div style="max-width: 900px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
+      <h2 class="ids-h2" style="margin: 0; font-size: 44px; line-height: 1.08; font-weight: 300; letter-spacing: -0.035em">Questions about<br><strong style="font-weight: 700">switching from {{ competitor.name }}.</strong></h2>
+      <div style="margin-top: 36px; border-bottom: 1px solid #DDE7F1">
+        {%- for faq in faqs.comparison %}<details style="border-top: 1px solid #DDE7F1; padding: 18px 0"><summary style="cursor: pointer; font-size: 18px; font-weight: 600; list-style: none">{{ faq.question | fillCopy(region, competitor) }}</summary><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #3D5470">{{ faq.answer | fillCopy(region, competitor) }}</p></details>{% endfor -%}
+      </div>
+      <p style="margin: 32px 0 0; font-size: 13px; color: #5B6B82">{{ competitor.name }} is a trademark of {{ competitor.owner }}. IDsign is not affiliated with or endorsed by {{ competitor.owner }}. Comparison reflects IDsign features only.</p>
+    </div>
+  </section>
+  </main>

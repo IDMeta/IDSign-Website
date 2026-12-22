@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vercel/
+.env*
+.DS_Store
+
+# Pre-refactor site, kept locally for reference. Safe to delete.
+_original/

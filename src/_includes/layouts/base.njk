@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ region.locale }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- set pageUrl = site.url + (region | regionPath) + pagePath %}
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ pageUrl }}">
+{%- for alternate in regions %}
+<link rel="alternate" hreflang="{{ alternate.locale }}" href="{{ site.url }}{{ alternate | regionPath }}{{ pagePath }}">
+{%- endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ pagePath }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ pageUrl }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:image" content="{{ site.url }}/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0A192F">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&amp;family=IBM+Plex+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/main.css">
+<script type="application/ld+json">{{ jsonLd | safe }}</script>
+<script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+<div class="ids-root" style="font-family: 'Sora', sans-serif; color: #0A192F; background: #FFFFFF; min-width: 0">
+{{ content | safe }}
+  {% include "partials/footer.njk" %}
+</div>
+</body>
+</html>

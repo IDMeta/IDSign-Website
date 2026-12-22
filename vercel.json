@@ -1,0 +1,28 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm test",
+  "outputDirectory": "dist",
+  "trailingSlash": true,
+  "rewrites": [
+    { "source": "/", "has": [{ "type": "header", "key": "x-vercel-ip-country", "value": "MY" }], "destination": "/my/index.html" },
+    { "source": "/:page([a-z-]+-alternative)/", "has": [{ "type": "header", "key": "x-vercel-ip-country", "value": "MY" }], "destination": "/my/:page/index.html" },
+    { "source": "/", "has": [{ "type": "header", "key": "x-vercel-ip-country", "value": "ID" }], "destination": "/id/index.html" },
+    { "source": "/:page([a-z-]+-alternative)/", "has": [{ "type": "header", "key": "x-vercel-ip-country", "value": "ID" }], "destination": "/id/:page/index.html" },
+    { "source": "/", "has": [{ "type": "header", "key": "x-vercel-ip-country", "value": "PH" }], "destination": "/ph/index.html" },
+    { "source": "/:page([a-z-]+-alternative)/", "has": [{ "type": "header", "key": "x-vercel-ip-country", "value": "PH" }], "destination": "/ph/:page/index.html" },
+    { "source": "/", "has": [{ "type": "header", "key": "x-vercel-ip-country", "value": "SG" }], "destination": "/sg/index.html" },
+    { "source": "/:page([a-z-]+-alternative)/", "has": [{ "type": "header", "key": "x-vercel-ip-country", "value": "SG" }], "destination": "/sg/:page/index.html" },
+    { "source": "/", "destination": "/au/index.html" },
+    { "source": "/:page([a-z-]+-alternative)/", "destination": "/au/:page/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "DENY" }
+      ]
+    }
+  ]
+}

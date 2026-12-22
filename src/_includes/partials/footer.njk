@@ -1,0 +1,20 @@
+{% import "partials/icons.njk" as icons %}
+{# In-page anchors on the home page; links back to it from everywhere else. #}
+{% set homePath = "" if isHome else (region | regionPath) + "/" %}
+<footer style="background: #061021; color: #8FA3BF; padding: 56px 0 40px; font-size: 14px">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; display: flex; justify-content: space-between; gap: 40px; flex-wrap: wrap">
+      <div style="max-width: 300px">{{ icons.logo(170, 50) }}<p style="margin: 16px 0 0; line-height: 1.6">Identity-verified e-signature, built on the IDmeta identity platform.</p></div>
+      <div style="display: flex; gap: 64px; flex-wrap: wrap">
+        <div style="display: grid; gap: 10px; align-content: start"><span style="color: #FFFFFF; font-weight: 600">Product</span><a href="{{ homePath }}#features" style="color: #8FA3BF; text-decoration: none">Features</a><a href="{{ homePath }}#pricing" style="color: #8FA3BF; text-decoration: none">Pricing</a></div>
+        <div style="display: grid; gap: 10px; align-content: start"><span style="color: #FFFFFF; font-weight: 600">Company</span><a href="https://idmetagroup.com" style="color: #8FA3BF; text-decoration: none">About IDmeta</a><a href="https://idmetagroup.com" style="color: #8FA3BF; text-decoration: none">Security</a><a href="mailto:verify@idmetagroup.com?subject=IDsign%20enquiry" style="color: #8FA3BF; text-decoration: none">Contact</a></div>
+        <div style="display: grid; gap: 10px; align-content: start"><span style="color: #FFFFFF; font-weight: 600">Compare</span>
+          {%- for item in competitors %}<a href="{{ region | regionPath }}/{{ item.slug }}/" style="color: #8FA3BF; text-decoration: none">{{ item.name }} alternative</a>{% endfor -%}
+        </div>
+        <div style="display: grid; gap: 10px; align-content: start"><span style="color: #FFFFFF; font-weight: 600">Regions</span>
+          {%- for item in regions %}<a href="/{{ item.code }}{{ pagePath }}" hreflang="{{ item.locale }}" style="color: #8FA3BF; text-decoration: none">{{ item.name }}</a>{% endfor -%}
+        </div>
+        <div style="display: grid; gap: 10px; align-content: start"><span style="color: #FFFFFF; font-weight: 600">Legal</span><a href="https://idmetagroup.com" style="color: #8FA3BF; text-decoration: none">Privacy</a><a href="https://idmetagroup.com" style="color: #8FA3BF; text-decoration: none">Terms</a></div>
+      </div>
+    </div>
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 13px">© 2026 IDmeta Group. All rights reserved. DocuSign, Adobe Acrobat Sign, Zoho Sign and PandaDoc are trademarks of their respective owners.</div>
+  </footer>

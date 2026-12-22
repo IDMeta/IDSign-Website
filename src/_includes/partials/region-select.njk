@@ -1,0 +1,3 @@
+<label style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; color: #3D5470">Prices in <select class="ids-region" aria-label="Choose your country for local pricing" style="font-family: 'Sora', sans-serif; font-size: 14px; font-weight: 600; padding: 11px 16px; border: 1px solid #DDE7F1; border-radius: 999px; background: #FFFFFF; color: #0A192F; cursor: pointer">
+  {%- for item in regions %}<option value="/{{ item.code }}{{ pagePath }}#pricing"{% if item.code == region.code %} selected{% endif %}>{{ item.name }} ({{ item.symbol }})</option>{% endfor -%}
+</select></label>

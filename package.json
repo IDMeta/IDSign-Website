@@ -1,0 +1,19 @@
+{
+  "name": "idsign-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IDsign marketing site with per-country pricing",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "eleventy --serve",
+    "clean": "node -e \"fs.rmSync('dist',{recursive:true,force:true})\"",
+    "build": "npm run clean && eleventy",
+    "test": "npm run build && node --test"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}
